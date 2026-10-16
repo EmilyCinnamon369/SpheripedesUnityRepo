@@ -1,0 +1,1 @@
+public enum PartCategory { Head, Body, Leg, Eye, Antenna, Mouth, Terminal, Special}

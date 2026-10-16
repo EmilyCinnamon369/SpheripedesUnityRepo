@@ -1,0 +1,1 @@
+public enum AIBehavior {Normal, Support, Frontline, Backline}
