@@ -36,8 +36,9 @@ public class TemplateLogger : MonoBehaviour {
         sb.AppendLine($"    Body:    {SlotName(template.body)}");
         sb.AppendLine($"    Legs:    {SlotName(template.legs)}");
         sb.AppendLine($"    Mouth:    {SlotName(template.mouth)}");
-        sb.AppendLine($"    Terminal:    {SlotName(template.terminal)}");
-        sb.AppendLine($"    Antenna:    {SlotName(template.antenna)}");
+        sb.AppendLine($"    Rear:    {SlotName(template.rear)}");
+        sb.AppendLine($"    Eyes:    {SlotName(template.eyes)}");
+        sb.AppendLine($"    Antennae:    {SlotName(template.antennae)}");
         sb.AppendLine($"    Special: {SlotName(template.special)}");
 
         // AI behavior
@@ -50,7 +51,6 @@ public class TemplateLogger : MonoBehaviour {
         sb.AppendLine($"    Attack:     {stats.attack:0.#}");
         sb.AppendLine($"    Defense:    {stats.defense:0.#}");
         sb.AppendLine($"    Speed:      {stats.speed:0.#}");
-        sb.AppendLine($"    Stamina:    {stats.stamina:0.#}");
         sb.AppendLine($"    Foraging:   {stats.foragingOutput * 100f:0.#}%");
         sb.AppendLine($"    Hunting:    {stats.huntingOutput * 100f:0.#}%");
         sb.AppendLine($"    Child Output:  {stats.children * 100f:0.#}%");

@@ -9,12 +9,14 @@ public class SpheripedeTemplate : ScriptableObject {
 
     [Header("Parts")]
     public PartData head;
-    public PartData antenna;
-    public PartData terminal;
+    public PartData antennae;
+    public PartData rear;
     public PartData mouth;
     public PartData body;
     public PartData legs;
+    public PartData eyes;
     public PartData special;
+    public string templateId;
 
     [Header("AI")]
     public AIBehavior defaultBehavior = AIBehavior.Normal;
@@ -32,5 +34,15 @@ public class SpheripedeTemplate : ScriptableObject {
     // Called by Unity when the asset is edited in the Inspector
     private void OnValidate() {
         _cachedStats = null; // invalidate cache
+    }
+
+    public static class TemplateDatabase {
+        private static Dictionary<string, SpheripedeTemplate> _byId;
+        public static void Initialize(SpheripedeTemplate[] allTemplates) {
+            _byId = new Dictionary<string, SpheripedeTemplate>();
+            foreach (var t in allTemplates) _byId[t.templateId] = t;
+        }
+        public static SpheripedeTemplate Get(string id) =>
+            _byId.TryGetValue(id, out var t) ? t : null;
     }
 }

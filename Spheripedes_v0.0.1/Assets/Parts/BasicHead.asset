@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartData
   partName: Basic Head
   category: 0
-  icon: {fileID: 0}
+  icon: {fileID: -8654803037466366762, guid: e54c340d9eea2ae498274b8b44bc070b, type: 3}
   description: A simple head.
   stats: []
   plantCost: 1

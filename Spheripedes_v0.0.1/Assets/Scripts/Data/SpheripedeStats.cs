@@ -2,27 +2,14 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class SpheripedeStats {
-    // Base values for a 'Pede with no parts
-        // Stat meanings:
-        //    (add stat meanings here lol)
-    public const float BASE_MAX_HP = 5f;
-    public const float BASE_ATTACK = 5f;
-    public const float BASE_DEFENSE = 0f;
-    public const float BASE_SPEED = 5f;
-
-    public const float BASE_FORAGING = 1f;   // 1.0 = 100% (no bonus)
-    public const float BASE_HUNTING = 0.1f;
-    public const float BASE_CHILDREN = 0f;
-
-    // Final computed values
+    // Stats
     public float maxHP;
     public float attack;
     public float defense;
     public float speed;
-    public float stamina;
 
     // misc stats
-    public float foragingOutput;
+    public float foragingOutput;// acts as a percentage
     public float huntingOutput;
     public float children;
 
@@ -35,17 +22,16 @@ public class SpheripedeStats {
         var stats = new SpheripedeStats();
 
         // Start with base values
-        stats.maxHP = BASE_MAX_HP;
-        stats.attack = BASE_ATTACK;
-        stats.defense = BASE_DEFENSE;
-        stats.speed = BASE_SPEED;
-        stats.stamina = BASE_STAMINA;
-        stats.foragingOutput = BASE_FORAGING;
-        stats.huntingOutput = BASE_HUNTING;
-        stats.children = BASE_CHILDREN;
+        stats.maxHP = 0;
+        stats.attack = 0;
+        stats.defense = 0;
+        stats.speed = 0;
+        stats.foragingOutput = 0;
+        stats.huntingOutput = 0;
+        stats.children = 0;
 
         // Collect all parts
-        var parts = new[] { template.head, template.body, template.rear, template.antennae, template.eyes, template.mouth, template.legs, template.stinger, template.special};
+        var parts = new[] { template.head, template.body, template.antennae, template.eyes, template.mouth, template.legs, template.rear, template.special};
 
         foreach (var part in parts) {
             if (part == null) continue;
@@ -86,9 +72,6 @@ public class SpheripedeStats {
             case PartStat.StatType.Speed:
                 speed += stat.isPercentage ? speed * stat.value : stat.value;
                 break;
-            case PartStat.StatType.Stamina:
-                stamina += stat.isPercentage ? stamina * stat.value : stat.value;
-                break;
             case PartStat.StatType.ForagingOutput:
                 foragingOutput += stat.isPercentage ? foragingOutput * stat.value : stat.value;
                 break;
@@ -107,7 +90,6 @@ public class SpheripedeStats {
         attack = Mathf.Max(0f, attack);
         defense = Mathf.Max(0f, defense);
         speed = Mathf.Max(1f, speed);
-        stamina = Mathf.Max(1f, stamina);
         foragingOutput = Mathf.Max(0f, foragingOutput);
         huntingOutput = Mathf.Max(0f, huntingOutput);
         children = Mathf.Max(1f, children);

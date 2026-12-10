@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartData
   partName: Basic Leg
   category: 2
-  icon: {fileID: 0}
+  icon: {fileID: 7100023118476822309, guid: ca1eecb50456dfa47aa2828324034b2f, type: 3}
   description: A simple leg.
   stats: []
   plantCost: 0

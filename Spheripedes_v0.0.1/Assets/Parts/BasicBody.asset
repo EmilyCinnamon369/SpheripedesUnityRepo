@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PartData
   partName: Basic Body
   category: 1
-  icon: {fileID: 0}
+  icon: {fileID: 6909644339466097100, guid: ceb105c0328fe154d9d07da84453af75, type: 3}
   description: A simple body segment.
   stats: []
   plantCost: 3

@@ -15,10 +15,11 @@ MonoBehaviour:
   templateName: TestTemplate1
   portrait: {fileID: 0}
   head: {fileID: 11400000, guid: 6b3ee3a132145cc478699dffefca0ba4, type: 2}
-  antenna: {fileID: 11400000, guid: 6bdca766dc392324890ea2e32ab62074, type: 2}
-  terminal: {fileID: 11400000, guid: 0f5a37aa32298c34c98e95688fe98b91, type: 2}
+  antennae: {fileID: 11400000, guid: 6bdca766dc392324890ea2e32ab62074, type: 2}
+  rear: {fileID: 11400000, guid: 0f5a37aa32298c34c98e95688fe98b91, type: 2}
   mouth: {fileID: 11400000, guid: c577937c3dfe3684798d8b86fda50500, type: 2}
   body: {fileID: 11400000, guid: 1b3c84a6212692646ae807c83266126b, type: 2}
   legs: {fileID: 11400000, guid: 2259f35f9be76b3479138bf226be47dd, type: 2}
+  eyes: {fileID: 0}
   special: {fileID: 0}
   defaultBehavior: 2
